@@ -1,6 +1,6 @@
 object FormMain: TFormMain
-  Left = 190
-  Top = 105
+  Left = 179
+  Top = 119
   Width = 544
   Height = 375
   Caption = 'Tree'
@@ -20,7 +20,7 @@ object FormMain: TFormMain
   object PanelDisplay: TPanel
     Left = 0
     Top = 0
-    Width = 536
+    Width = 528
     Height = 41
     Align = alTop
     TabOrder = 0
@@ -28,7 +28,7 @@ object FormMain: TFormMain
       Left = 96
       Top = 9
       Width = 15
-      Height = 18
+      Height = 22
       Cursor = crHandPoint
       Caption = '«·Œÿ'
       Font.Charset = ARABIC_CHARSET
@@ -62,8 +62,8 @@ object FormMain: TFormMain
   end
   object StatusBar1: TStatusBar
     Left = 0
-    Top = 329
-    Width = 536
+    Top = 317
+    Width = 528
     Height = 19
     Panels = <>
     SimplePanel = False
@@ -71,8 +71,8 @@ object FormMain: TFormMain
   object ScrollBox: TScrollBox
     Left = 0
     Top = 41
-    Width = 536
-    Height = 288
+    Width = 528
+    Height = 276
     Align = alClient
     TabOrder = 2
     object Image: TImage
