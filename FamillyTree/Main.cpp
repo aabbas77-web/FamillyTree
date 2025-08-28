@@ -389,7 +389,7 @@ void __fastcall TFormMain::BuildTree(TCanvas *pCanvas)
     PanelDisplay->Caption = "Building...";
     BuildTree(x,y,Angle,Length);
     PanelDisplay->Caption = "";
-    pBitmap->SaveToFile("c:\\test.bmp");
+    pBitmap->SaveToFile("d:\\test.bmp");
 }
 //---------------------------------------------------------------------------
 void __fastcall TFormMain::SaveAsEMF(AnsiString strFileName)
